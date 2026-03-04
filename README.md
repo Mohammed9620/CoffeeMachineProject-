@@ -1,6 +1,6 @@
 # CoffeeMachineProject-
 A Python command-line application that simulates a digital coffee machine
-# Coffee Machine Project ☕
+
 
 A Python-based command-line application that simulates a digital coffee machine. This project demonstrates foundational programming concepts such as while-loops, functions, resource management, and state handling.
 
